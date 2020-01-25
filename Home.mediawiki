@@ -9,3 +9,6 @@ Welcome to the FreeRTOS-ATMega328 wiki!
 * 2k SRAM
 * 1k EEPROM
 * If familiar with ARM Cortex, some things seem odd: while the general purpose MCU registers are memory mapped, flash is not.  Data in flash can be read using LPM / ELPM instructions ([Extended] Load Program Memory).
+
+==Tools==
+* [https://www.nongnu.org/avrdude/user-manual/avrdude.html AVRdude Manual]
